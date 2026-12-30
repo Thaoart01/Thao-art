@@ -266,27 +266,27 @@ Lỗi hay gặp: không có chỉ số, mô tả mơ hồ ("thưởng hấp dẫ
 
 | Hình | Tên | Thế giới | Loại | Kỹ năng |
 | --- | --- | --- | --- | --- |
-| <img src="harvest-king-media/enemy/pitchfork-farmer.png" width="70"> | Nông dân cầm chĩa | 1. Nông trại | Thường | Đi bộ tới, đâm chĩa cận chiến. Hay đi thành hàng 3 |
-| <img src="harvest-king-media/enemy/gunman.png" width="70"> | Người cầm súng | 1. Nông trại | Thường | Dừng ở xa, bắn từng viên đạn |
-| <img src="harvest-king-media/enemy/scythe-farmer.png" width="70"> | Người cầm lưỡi hái | 1. Nông trại | Thường, trâu máu | Chém ngang trúng nhiều hero một lần |
-| <img src="harvest-king-media/enemy/bucket-bomber.png" width="70"> | Người đội xô ném bom | 1. Nông trại | Thường | Đứng sau ném bom xanh, nổ thành vùng lửa |
-| <img src="harvest-king-media/enemy/tractor.png" width="70"> | Máy cày | 1. Nông trại | Boss | Tiến thẳng, quật dàn cào trúng cả hàng hero |
-| <img src="harvest-king-media/enemy/dynamite-truck.png" width="70"> | Xe tải chở thuốc nổ | 1. Nông trại | Boss | Mỗi lượt tung 5–6 thỏi thuốc nổ, rơi rải rác rồi nổ. Có nông dân đi kèm |
-| <img src="harvest-king-media/enemy/giant-farmer.png" width="70"> | Nông dân khổng lồ | 1. Nông trại | Boss | Đập chùy gây sát thương vùng, phun lửa từ ống pháo |
-| <img src="harvest-king-media/enemy/pot-chef.png" width="70"> | Đầu bếp nồi súp | 2. Nhà bếp | Thường | Đập muôi cận chiến. **Khi chết, nồi phồng lên rồi nổ** trúng hero đứng gần |
-| <img src="harvest-king-media/enemy/knife-cook.png" width="70"> | Phụ bếp cầm dao | 2. Nhà bếp | Thường | Chạy tới chém đòn mạnh, máu thấp |
-| <img src="harvest-king-media/enemy/pan-chef.png" width="70"> | Bếp trưởng cầm chảo | 2. Nhà bếp | Thường, trâu máu | Đập chảo, **làm choáng hero** (vòng sao trên đầu) |
-| <img src="harvest-king-media/enemy/egg-thrower.png" width="70"> | Người bán trứng | 2. Nhà bếp | Hỗ trợ, đánh xa | Ném trứng từ xa. **Ném trứng cho đồng đội để hồi máu** (số màu xanh) |
-| <img src="harvest-king-media/enemy/rolling-pin-chef.png" width="70"> | Đầu bếp cây cán bột | 2. Nhà bếp | Thường, trâu máu | Quật ngang trúng nhiều hero một lần |
-| <img src="harvest-king-media/enemy/chicken.png" width="70"> | Gà | 2. Nhà bếp | Lính của boss | Đi cùng xe tăng trứng, chạy nhanh, mổ cận chiến |
-| <img src="harvest-king-media/enemy/egg-tank.png" width="70"> | Xe tăng trứng | 2. Nhà bếp | Boss | Bắn trứng nổ vùng, có gà chạy theo hai bên |
-| <img src="harvest-king-media/enemy/robot-chef.png" width="70"> | Robot nồi súp | 2. Nhà bếp | Boss | Xoay dao chém cả vòng quanh người. Nổ lớn khi chết |
-| <img src="harvest-king-media/enemy/zombie-boomato.png" width="70"> | Cà chua thối | 3. Cà chua thối | Thường | Đập xương. **Khi chết phồng to rồi nổ**, giống hệt Boomato của mình |
-| <img src="harvest-king-media/enemy/zombie-broccoli.png" width="70"> | Bông cải thối | 3. Cà chua thối | Thường, đánh xa | Bắn cung từ xa, giống Broc Hood |
-| <img src="harvest-king-media/enemy/zombie-carrot.png" width="70"> | Cà rốt thối | 3. Cà chua thối | Thường | Lao tới chém đòn rất đau, giống Carrotus |
-| <img src="harvest-king-media/enemy/zombie-staff-eggplant.png" width="70"> | Củ thối cầm gậy | 3. Cà chua thối | Thường, trâu máu | Đi đầu chịu đòn, quật gậy cận chiến |
-| <img src="harvest-king-media/enemy/zombie-watermelon-boss.png" width="70"> | Dưa hấu thối | 3. Cà chua thối | Boss | Nhảy tới, giáng búa nứt đất, trúng cả vùng. Là bản xác sống của Wathormelon |
-| <img src="harvest-king-media/enemy/zombie-eggplant-boss.png" width="70"> | Cà tím khổng lồ | 3. Cà chua thối | Boss | Nhảy từng bước, đập chùy trúng cả vùng |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_1_nong_dan_cam_chia/avatar.png" width="70"> | Nông dân cầm chĩa | 1. Nông trại | Thường | Đi bộ tới, đâm chĩa cận chiến. Hay đi thành hàng 3 |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_3_nguoi_cam_sung/avatar.png" width="70"> | Người cầm súng | 1. Nông trại | Thường | Dừng ở xa, bắn từng viên đạn |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_4_nguoi_cam_luoi_hai/avatar.png" width="70"> | Người cầm lưỡi hái | 1. Nông trại | Thường, trâu máu | Chém ngang trúng nhiều hero một lần |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_6_nguoi_doi_xo_nem_bom/avatar.png" width="70"> | Người đội xô ném bom | 1. Nông trại | Thường | Đứng sau ném bom xanh, nổ thành vùng lửa |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_2_may_cay/avatar.png" width="70"> | Máy cày | 1. Nông trại | Boss | Tiến thẳng, quật dàn cào trúng cả hàng hero |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_5_xe_tai_cho_thuoc_no/avatar.png" width="70"> | Xe tải chở thuốc nổ | 1. Nông trại | Boss | Mỗi lượt tung 5–6 thỏi thuốc nổ, rơi rải rác rồi nổ. Có nông dân đi kèm |
+| <img src="harvest-king-media/enemy_theo_map/enemy_1_7_nong_dan_khong_lo/avatar.png" width="70"> | Nông dân khổng lồ | 1. Nông trại | Boss | Đập chùy gây sát thương vùng, phun lửa từ ống pháo |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_1_dau_bep_noi_sup/avatar.png" width="70"> | Đầu bếp nồi súp | 2. Nhà bếp | Thường | Đập muôi cận chiến. **Khi chết, nồi phồng lên rồi nổ** trúng hero đứng gần |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_2_phu_bep_cam_dao/avatar.png" width="70"> | Phụ bếp cầm dao | 2. Nhà bếp | Thường | Chạy tới chém đòn mạnh, máu thấp |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_4_bep_truong_cam_chao/avatar.png" width="70"> | Bếp trưởng cầm chảo | 2. Nhà bếp | Thường, trâu máu | Đập chảo, **làm choáng hero** (vòng sao trên đầu) |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_3_nguoi_ban_trung/avatar.png" width="70"> | Người bán trứng | 2. Nhà bếp | Hỗ trợ, đánh xa | Ném trứng từ xa. **Ném trứng cho đồng đội để hồi máu** (số màu xanh) |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_7_dau_bep_cay_can_bot/avatar.png" width="70"> | Đầu bếp cây cán bột | 2. Nhà bếp | Thường, trâu máu | Quật ngang trúng nhiều hero một lần |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_5_ga/avatar.png" width="70"> | Gà | 2. Nhà bếp | Lính của boss | Đi cùng xe tăng trứng, chạy nhanh, mổ cận chiến |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_6_xe_tang_trung/avatar.png" width="70"> | Xe tăng trứng | 2. Nhà bếp | Boss | Bắn trứng nổ vùng, có gà chạy theo hai bên |
+| <img src="harvest-king-media/enemy_theo_map/enemy_2_8_robot_noi_sup/avatar.png" width="70"> | Robot nồi súp | 2. Nhà bếp | Boss | Xoay dao chém cả vòng quanh người. Nổ lớn khi chết |
+| <img src="harvest-king-media/enemy_theo_map/enemy_3_1_ca_chua_thoi/avatar.png" width="70"> | Cà chua thối | 3. Cà chua thối | Thường | Đập xương. **Khi chết phồng to rồi nổ**, giống hệt Boomato của mình |
+| <img src="harvest-king-media/enemy_theo_map/enemy_3_2_bong_cai_thoi/avatar.png" width="70"> | Bông cải thối | 3. Cà chua thối | Thường, đánh xa | Bắn cung từ xa, giống Broc Hood |
+| <img src="harvest-king-media/enemy_theo_map/enemy_3_4_ca_rot_thoi/avatar.png" width="70"> | Cà rốt thối | 3. Cà chua thối | Thường | Lao tới chém đòn rất đau, giống Carrotus |
+| <img src="harvest-king-media/enemy_theo_map/enemy_3_3_cu_thoi_cam_gay/avatar.png" width="70"> | Củ thối cầm gậy | 3. Cà chua thối | Thường, trâu máu | Đi đầu chịu đòn, quật gậy cận chiến |
+| <img src="harvest-king-media/enemy_theo_map/enemy_3_5_dua_hau_thoi/avatar.png" width="70"> | Dưa hấu thối | 3. Cà chua thối | Boss | Nhảy tới, giáng búa nứt đất, trúng cả vùng. Là bản xác sống của Wathormelon |
+| <img src="harvest-king-media/enemy_theo_map/enemy_3_6_ca_tim_khong_lo/avatar.png" width="70"> | Cà tím khổng lồ | 3. Cà chua thối | Boss | Nhảy từng bước, đập chùy trúng cả vùng |
 
 #### Người chơi khen và chê
 
@@ -308,7 +308,7 @@ Nhận định từ 10 level đã chơi và dữ liệu web.
 
 #### Còn phải làm
 
-- [ ] GIF đánh và kỹ năng của 21 hero chưa sở hữu
+- [ ] GIF đánh và kỹ năng của 21 hero chưa sở hữu; GIF kỹ năng của Kiwrench, Chili Mage
 - [ ] Tầm đánh và lượng nước của 25 hero còn lại (chỉ hiện khi dùng trong trận)
 - [ ] Farm (level 14), Modes (level 15), Runes
 - [ ] Giá Veggie Pass, giá các gói Seed Token lớn, phần đầu bảng tỷ lệ Epic và Legendary pack
